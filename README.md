@@ -9,4 +9,4 @@ Aerospace engineering student at Missouri S&T (Class of 2030) and member of the 
 
 **Languages:** English, Spanish
 
-📫 [LinkedIn](https://www.linkedin.com/in/david-ramos-bautista-65112b394)
+📫 [LinkedIn](https://www.linkedin.com/in/david-ramos-bautista)
